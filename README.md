@@ -1,16 +1,43 @@
-## Hi there 👋
+# Hey folks, I'm IvoryPiston81 🚀
 
-<!--
-**IvoryPiston81/IvoryPiston81** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Technical writer · Building things on the web
 
-Here are some ideas to get you started:
+> Howdy! Currently learning Julia. Mostly Python, Go & Rust. Never far from CTFs. 🛰️
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Currently
+
+- 📚 Learning Python and OCaml
+- 🧪 Exploring debugging
+- 🔨 Building a Rust rewrite of something
+
+### Off the clock
+
+- ⚡ My side projects have side projects.
+
+### Away from the keyboard
+
+- Loves surfing
+- Will happily debate editor themes
+
+### Curious about
+
+- developer tooling
+- distributed systems
+- databases
+
+### Tech I use
+
+- `Elixir`
+- `Go & Docker`
+- `Python`
+- `C#`
+- `Haskell`
+- `Rust`
+- `Zig`
+
+### Who am I
+
+- 💬 Ask me about testing
+- 📍 Based in Leeds, UK
+
+_Always happy to talk shop._
